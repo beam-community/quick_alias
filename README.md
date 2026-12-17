@@ -1,6 +1,9 @@
 # QuickAlias
 
-**QuickAlias is part of the [thoughtbot Elixir family][elixir-phoenix] of projects.**
+> [!WARNING]
+> **QuickAlias is no longer maintained.** The repository is archived and will not receive fixes or new releases.
+> Version 0.1.0 remains available on [Hex](https://hex.pm/packages/quick_alias) and keeps working as published.
+> If you need changes, fork the repository.
 
 QuickAlias allows aliasing entire namespaces of modules in your `.iex.exs`
 files.
