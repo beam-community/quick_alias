@@ -35,8 +35,8 @@ end
 See the [CONTRIBUTING] document.
 Thank you, [contributors]!
 
-  [CONTRIBUTING]: CONTRIBUTING.md
-  [contributors]: https://github.com/thoughtbot/templates/graphs/contributors
+  [CONTRIBUTING]: https://github.com/beam-community/.github/blob/main/CONTRIBUTING.md
+  [contributors]: https://github.com/beam-community/quick_alias/graphs/contributors
 
 ## License
 
